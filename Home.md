@@ -1,4 +1,5 @@
 Welcome to the Baxter_Moveit_Stomp_Trac_ik_config wiki!
+
 Baxter_Moveit_Stomp_Trac_ik_config is the use of Moveit motion planner and STOMP motion planning library and Trac_ik to get the robotic joint motion and  reverse the robot to achieve the robot arm movement.
 
 Introdution and installation
